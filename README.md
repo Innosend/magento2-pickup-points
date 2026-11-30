@@ -1,5 +1,7 @@
 # Innosend Pickup Points Module for Magento 2
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/innosend/magento2-pickup-points.svg)](https://packagist.org/packages/innosend/magento2-pickup-points)
+
 This module provides pickup points selection functionality in the Magento 2 checkout.
 
 ## Installation
